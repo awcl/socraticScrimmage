@@ -1,0 +1,2 @@
+# socraticScrimmage
+Starting somewhere
